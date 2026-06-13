@@ -1,8 +1,8 @@
 {
   "name": "figma-equation-lab-plugin",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
-  "description": "A fresh Figma plugin foundation for LaTeX equation workflows.",
+  "description": "Create and edit LaTeX equations as SVG nodes in Figma.",
   "license": "UNLICENSED",
   "type": "module",
   "scripts": {
@@ -10,11 +10,12 @@
     "build:dev": "node scripts/build.mjs",
     "build:watch": "node scripts/build.mjs --watch",
     "check": "tsc -p tsconfig.plugin.json --noEmit && tsc -p tsconfig.ui.json --noEmit",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "release:check": "npm run check && npm run build && node scripts/release-check.mjs"
   },
   "devDependencies": {
     "@figma/plugin-typings": "^1.128.0",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "prettier": "^3.8.3",
     "typescript": "^6.0.3"
   },

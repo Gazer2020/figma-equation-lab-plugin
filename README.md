@@ -43,7 +43,12 @@ Then import `manifest.json` in Figma through `Plugins > Development > Import plu
 - `npm run build:dev` - development bundle with inline sourcemaps
 - `npm run build:watch` - rebuild while editing
 - `npm run check` - TypeScript type check
+- `npm run release:check` - validate code, production output, manifest, and Community assets
 - `npm run format` - Prettier formatting
+
+## Publishing
+
+See `PUBLISHING.md` for the Community listing copy, release checklist, security disclosure notes, and publishing assets.
 
 ## Notes
 
